@@ -1,4 +1,4 @@
-FROM php:8.2-fpm-alpine
+FROM us-docker.pkg.dev/macpaw-devops/nix/base/php:8.5.14-r0
 
 # Install system dependencies
 RUN apk add --no-cache \
